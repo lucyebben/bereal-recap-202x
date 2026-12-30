@@ -11,7 +11,7 @@ y, sr = librosa.load(audio_path)
 intensities = librosa.feature.rms(y=y)
 
 # Image Processing
-image_folder = 'Downloads\BEREALS-2026'
+image_folder = 'BEREALS-2026'
 image_paths = sorted(os.listdir(image_folder))
 
 frames = []
