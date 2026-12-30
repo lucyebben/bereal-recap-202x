@@ -6,12 +6,12 @@ import moviepy.editor as mp
 from tqdm import tqdm  # Importing tqdm for the progress bar
 
 # Audio Analysis
-audio_path = 'music.mp3'
+audio_path = 'Downloads\headrush.mp3'
 y, sr = librosa.load(audio_path)
 intensities = librosa.feature.rms(y=y)
 
 # Image Processing
-image_folder = 'bereal-export'
+image_folder = 'Downloads\BEREALS-2026'
 image_paths = sorted(os.listdir(image_folder))
 
 frames = []
