@@ -6,7 +6,7 @@ import moviepy as mp
 from tqdm import tqdm  # Importing tqdm for the progress bar
 
 # Audio Analysis
-audio_path = 'Downloads\headrush.mp3'
+audio_path = 'headrush.mp3'
 y, sr = librosa.load(audio_path)
 intensities = librosa.feature.rms(y=y)
 
