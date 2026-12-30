@@ -52,11 +52,11 @@ rescale_factor = audio_length / frame_durations_sum
 frame_durations = [duration * rescale_factor for duration in frame_durations]
 
 # Set the durations for each frame
-video_clip = video_clip.set_make_frame(lambda t: frames[int(t / audio_length * total_frames)])
+video_clip = video_clip.with_updated_frame_function(lambda t: frames[int(t / audio_length * total_frames)])
 
 # Set audio to middle clip
 audio = mp.AudioFileClip(audio_path)
-video_clip = video_clip.set_audio(audio)
+video_clip = video_clip.with_audio(audio)
 
 
 # Concatenate cover clip, video clip, and cover clip
