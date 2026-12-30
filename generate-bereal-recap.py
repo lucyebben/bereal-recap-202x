@@ -2,7 +2,7 @@ import os
 import cv2
 import numpy as np
 import librosa
-import moviepy.editor as mp
+import moviepy as mp
 from tqdm import tqdm  # Importing tqdm for the progress bar
 
 # Audio Analysis
